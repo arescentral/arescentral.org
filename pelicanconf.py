@@ -26,7 +26,7 @@ THEME_STATIC_DIR  = ""
 TYPOGRIFY         = True
 
 PATH                    = "content"
-PATH_METADATA           = "^(?P<fullname>(?:.*/)?(?P<slug>[^/.]*))(?P<ext>\..*)?$"
+PATH_METADATA           = r"^(?P<fullname>(?:.*/)?(?P<slug>[^/.]*))(?P<ext>\..*)?$"
 IGNORE_FILES            = [".*", "*.rsti", "*.css", "*.scss"]
 USE_FOLDER_AS_CATEGORY  = False
 DIRECT_TEMPLATES        = ["index"]
