@@ -5,6 +5,19 @@ Version History
    :local:
    :backlinks: none
 
+..  _v060a:
+
+1994-08-04 `Ares 0.60A`_
+------------------------
+
+Known from the Eagles Nest Mac BBS:
+
+    Thanks for your interest in Ares, a new game in development.
+
+    I am seeking criticism and comments from entertainment professionals on this limited release. I am hoping to continue development on Ares between other projects, and would be grateful for any practical advice on design and technical elements of game development from experienced people.
+
+    Future versions of Ares will maintain the arcade/action flavor of this version, but will contain more aspects of adventure and puzzle-solving, evolving into a more sophisticated experience. Ultimately Ares may incorporate more elements of plot and character, using multi-media tools such as QuickTime to tell the interactive story.
+
 ..  _v1-0-demo:
 
 1997-08-12 `Ares 1.0 Demo`_
@@ -269,6 +282,7 @@ Changes:
     could harm arbitrary enemy ships at any range
 *   Includes scenario editor Hera 1.0
 
+..  _Ares 0.60A: https://downloads.arescentral.org/Ares/Ares-0.60A.zip
 ..  _Ares 1.0 Demo: https://downloads.arescentral.org/Ares/Ares-1.0-Demo.zip
 ..  _Ares 1.0.1 Demo: https://downloads.arescentral.org/Ares/Ares-1.0.1-Demo.zip
 ..  _Ares 1.1.0: https://downloads.arescentral.org/Ares/Ares-1.1.0.zip
