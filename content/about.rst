@@ -33,6 +33,7 @@ of the old game.
 
 *   `Version History </about/versions>`_
 
+    *   `Ares 0.60A </about/versions#v0-60a>`_
     *   `Ares 1.0 Demo </about/versions#v1-0-demo>`_
     *   `Ares 1.0.1 Demo </about/versions#v1-0-1-demo>`_
     *   `Ares 1.0 </about/versions#v1-0>`_
