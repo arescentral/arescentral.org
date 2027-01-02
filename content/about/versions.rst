@@ -5,7 +5,7 @@ Version History
    :local:
    :backlinks: none
 
-..  _v060a:
+..  _v0-60a:
 
 1994-08-04 `Ares 0.60A`_
 ------------------------
